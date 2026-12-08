@@ -18,3 +18,34 @@ data structures useful in software engineering
 
 dynamic-programming/ folder specifically for dp practice and related leetcode
 questions
+
+### Notes 
+
+Strategies for identifying the problem and solution pattern
+
+Based on problem:
+- mix/max/count choices = DP or greedy algo 
+- all combos/permutations = backtracking or recursion 
+- find pattern/find path = BFS 
+- top-k/k-th largest = heap 
+- contiguous subarr/substr = sliding window 
+- subsequence not contiguous = DP
+
+Based on input type:
+- two arrays/strings = 2D DP 
+- sorted data = binary search or double pointer movements 
+- grid / relationships = graph traversal 
+
+Based on Big-O expectations 
+- O(2^n) = backtracking, bitmasking 
+- O(n^2) = 2D DP, nested loops 
+- O(n log n) or O(n) = sort, heap, sliding window, hashing
+- O(log n) = binary search
+
+Strategies for solving incrementally
+- Identify brute force solution that succeeds even if bad efficiency
+- Identify recomputation points 
+    - same subproblems repeated = memo or DP
+    - rescanning same range = sliding window 
+    - searching a value repeated = hash map 
+    - repeated find min/max = heap
